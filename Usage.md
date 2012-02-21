@@ -27,7 +27,7 @@ var parser = from x in Chars.Digit().Not()
 Parseqではクエリ構文を用いてパーサを組み上げます。 from x in parser で パーサが成功した時の戻り値がxに格納されます。
 from を重ねると PEGでいう「並び」に相当し、重ねたparserが全て成功すれば全体の（組み合わせた）パーサも成功します。逆に重ねたパーサのうちの一つでも失敗すれば全体も失敗します。パーサが失敗した場合は入力はパースの開始位置までバックトラックされます。
 
-# 作ったParserをテストする
+## 作ったParserをテストする
 
   var parser = from x in Chars.Digit().Not()
                from y in Chars.Any()
