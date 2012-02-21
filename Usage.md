@@ -13,7 +13,7 @@ Chars.Digit()
 
 これは数値にマッチするパーサです。このパーサを否定して数値以外にマッチするパーサを作ってみます。
 
-//using Parseq.Combinators
+using Parseq.Combinators
 Chars.Digit().Not()
 
 Not<TToken,TResult>(this Parser<TToken,TResult>)はParseq.Combinator内の拡張メソッドです。これは入力に与えられたパーサが失敗すれば成功し、成功すれば失敗するパーサです。この時、入力は消費しません。PEG(Parser Expression Grammer)のNot述語に対応しています。
