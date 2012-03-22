@@ -18,8 +18,6 @@ Twitter IDにマッチする正規表現は@[a-z0-9_]{1,15}です。これをPar
 
 > let you make twitter-id parser using Parseq.
 
-> to match twitter-id regular expression is @[a-z0-9_]{1,15}. it will be express by Parseq.
-
 `
 var twitterId = from x in '@'.Satisfy()
                 from y in Chars.Letter().Or(Chars.Digit()).Many(1,15)
