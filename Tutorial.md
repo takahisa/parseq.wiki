@@ -7,7 +7,7 @@ Parseqは動作に入力用のストリームを必要としますが、標準�
 
 ユーザーがParseq.Stream<TToken>を実装したクラスを実装する必要があります。
 
->_Parseq needs input-stream, but don't outfit it by default._
+>_Parseq needs input-stream, but don't provide it by default._
 
 >_you have to implement Parseq.Stream class._
 
