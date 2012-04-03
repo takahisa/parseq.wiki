@@ -7,7 +7,7 @@ but Parseq is different these libraries, you can create parsers using LINQ.
 
 NuGet
 -----------
-[Parseq - a monadic parser combinator library for C# (NuGet)](https://nuget.org/packages/Parseq) <br/>
+- [Parseq - a monadic parser combinator library for C# (NuGet)](https://nuget.org/packages/Parseq) <br/>
 
 Documentation
 -------------
