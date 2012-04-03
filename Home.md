@@ -1,5 +1,4 @@
-ParseqはC#向けのモナディックなパーサーコンビネーターライブラリです。
-
+ParseqはC#向けのモナディックなパーサーコンビネーターライブラリです。<br/>
 F#のFParsecやHaskellのParsecの影響を受けて設計されていますが、Parseqはこれらのライブラリと異なりLINQを用いてパーサを構築することが可能です。
 
 > Parseq is a monadic parser combinator library for C#.<br/>
