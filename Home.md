@@ -1,6 +1,8 @@
-Parseq is a monadic parser combinator library for C#.<br/>
-The design of Parseq have been affected by FParsec (F#) and Parsec (Haskell) <br/>
-But Parseq is different these libraries, you can construct parsers using LINQ. 
+Parseq is a monadic parser combinator library for C#.
+
+Parseq has a very high affinity with LINQ, so you can process parsers and parse results using it.
+The design of Parseq is strongly affected by parser combinator library such as parsec and Fparsec,
+combinator functions have some degree of interchangeability.
 
 The lastest stable release is available on NuGet.
 
