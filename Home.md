@@ -14,7 +14,6 @@ NuGet
 
 Documentation
 -------------
-- [About Parseq](https://github.com/linerlock/parseq/wiki/About)
 - [License](https://github.com/linerlock/parseq/wiki/License)
 - [Tutorial](https://github.com/linerlock/parseq/wiki/Tutorial)
 - [Reference](https://github.com/linerlock/parseq/wiki/Reference)
